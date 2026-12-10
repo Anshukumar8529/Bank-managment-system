@@ -8,7 +8,7 @@ public class Con {
 
     public Con(){
         try {
-            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/bankSystem","root","Anshu@22277321");
+            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/bankSystem","root","psw");
             statement = connection.createStatement();
 
         } catch (Exception e) {
